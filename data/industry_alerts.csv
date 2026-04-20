@@ -1,0 +1,70 @@
+country_iso2,event_count,avg_goldstein,avg_tone,conflict_score,tension_index,risk_level,tourism_drop_pct,travel_advice,investment_advice,airline_advice,aid_advice
+US,212,0.7424528301886792,-1.2535039853764032,-0.7424528301886792,0.5192,High,38.9,🚨 Avoid — High risk for tourists,📉 High Risk — Consider divesting,🚫 Reroute flights — Avoid airspace,🆘 Prepare humanitarian aid
+AJ,2,-10.0,-3.59116022099447,10.0,0.4769,High,35.8,🚨 Avoid — High risk for tourists,📉 High Risk — Consider divesting,🚫 Reroute flights — Avoid airspace,🆘 Prepare humanitarian aid
+AS,125,0.7024,-3.4302576585819304,-0.7024,0.4127,High,31.0,🚨 Avoid — High risk for tourists,📉 High Risk — Consider divesting,🚫 Reroute flights — Avoid airspace,🆘 Prepare humanitarian aid
+IS,74,-1.6175675675675676,-3.831778674843001,1.6175675675675676,0.3948,Medium,29.6,⚠️  Caution — Monitor situation,📊 Caution — Hedge positions,⚠️  Monitor airspace,Monitor closely
+IR,81,-0.4382716049382716,-4.162127865053482,0.4382716049382716,0.381,Medium,28.6,⚠️  Caution — Monitor situation,📊 Caution — Hedge positions,⚠️  Monitor airspace,Monitor closely
+PK,70,-0.5214285714285715,-5.11818690206754,0.5214285714285715,0.3744,Medium,28.1,⚠️  Caution — Monitor situation,📊 Caution — Hedge positions,⚠️  Monitor airspace,Monitor closely
+RS,12,-4.833333333333333,-1.715204221069012,4.833333333333333,0.3622,Medium,27.2,⚠️  Caution — Monitor situation,📊 Caution — Hedge positions,⚠️  Monitor airspace,Monitor closely
+NI,62,-0.6258064516129032,-3.450766357849857,0.6258064516129032,0.3528,Medium,26.5,⚠️  Caution — Monitor situation,📊 Caution — Hedge positions,⚠️  Monitor airspace,Monitor closely
+AF,6,-3.216666666666667,-6.29067245119306,3.216666666666667,0.352,Medium,26.4,⚠️  Caution — Monitor situation,📊 Caution — Hedge positions,⚠️  Monitor airspace,Monitor closely
+UK,76,-0.1368421052631579,-1.3080246487924438,0.1368421052631579,0.3458,Medium,25.9,⚠️  Caution — Monitor situation,📊 Caution — Hedge positions,⚠️  Monitor airspace,Monitor closely
+BH,1,-2.0,-8.91089108910891,2.0,0.3375,Medium,25.3,⚠️  Caution — Monitor situation,📊 Caution — Hedge positions,⚠️  Monitor airspace,Monitor closely
+SN,1,-2.0,-6.60264105642257,2.0,0.3202,Medium,24.0,⚠️  Caution — Monitor situation,📊 Caution — Hedge positions,⚠️  Monitor airspace,Monitor closely
+UZ,2,-5.0,2.74725274725275,5.0,0.3183,Medium,23.9,⚠️  Caution — Monitor situation,📊 Caution — Hedge positions,⚠️  Monitor airspace,Monitor closely
+SF,27,-0.8777777777777779,-4.653461115019281,0.8777777777777779,0.3177,Medium,23.8,⚠️  Caution — Monitor situation,📊 Caution — Hedge positions,⚠️  Monitor airspace,Monitor closely
+TH,16,-0.70625,-5.123167137279538,0.70625,0.3017,Medium,22.6,⚠️  Caution — Monitor situation,📊 Caution — Hedge positions,⚠️  Monitor airspace,Monitor closely
+CO,5,1.6800000000000002,-13.5458167330677,-1.6800000000000002,0.2961,Medium,22.2,⚠️  Caution — Monitor situation,📊 Caution — Hedge positions,⚠️  Monitor airspace,Monitor closely
+MY,3,-2.0,-2.1978021978022,2.0,0.2901,Medium,21.8,⚠️  Caution — Monitor situation,📊 Caution — Hedge positions,⚠️  Monitor airspace,Monitor closely
+BU,1,-2.0,-1.63447251114413,2.0,0.283,Medium,21.2,⚠️  Caution — Monitor situation,📊 Caution — Hedge positions,⚠️  Monitor airspace,Monitor closely
+SW,17,-0.8176470588235294,0.0,0.8176470588235294,0.2673,Medium,20.0,⚠️  Caution — Monitor situation,📊 Caution — Hedge positions,⚠️  Monitor airspace,Monitor closely
+IN,55,1.4672727272727273,0.6587636319633685,-1.4672727272727273,0.2656,Medium,19.9,⚠️  Caution — Monitor situation,📊 Caution — Hedge positions,⚠️  Monitor airspace,Monitor closely
+TZ,4,0.125,-5.0,-0.125,0.2653,Medium,19.9,⚠️  Caution — Monitor situation,📊 Caution — Hedge positions,⚠️  Monitor airspace,Monitor closely
+KG,4,-1.0750000000000002,-1.2386248736097052,1.0750000000000002,0.2638,Medium,19.8,⚠️  Caution — Monitor situation,📊 Caution — Hedge positions,⚠️  Monitor airspace,Monitor closely
+SP,3,0.0999999999999998,-4.50314712609794,-0.0999999999999998,0.2607,Medium,19.6,⚠️  Caution — Monitor situation,📊 Caution — Hedge positions,⚠️  Monitor airspace,Monitor closely
+CA,19,0.2631578947368421,-1.2524891421181692,-0.2631578947368421,0.2555,Medium,19.2,⚠️  Caution — Monitor situation,📊 Caution — Hedge positions,⚠️  Monitor airspace,Monitor closely
+TN,4,0.625,-5.0,-0.625,0.2542,Medium,19.1,⚠️  Caution — Monitor situation,📊 Caution — Hedge positions,⚠️  Monitor airspace,Monitor closely
+IT,3,-0.2,-2.255663430420713,0.2,0.2505,Medium,18.8,⚠️  Caution — Monitor situation,📊 Caution — Hedge positions,⚠️  Monitor airspace,Monitor closely
+FR,23,0.1304347826086957,1.900981780104084,-0.1304347826086957,0.2405,Low,18.0,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+BE,1,1.0,-4.53001132502832,-1.0,0.2381,Low,17.9,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+GM,30,1.7933333333333332,-1.2232300864172048,-1.7933333333333332,0.2369,Low,17.8,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+SZ,11,0.9090909090909092,-2.13404571374282,-0.9090909090909092,0.2364,Low,17.7,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+KU,6,1.4833333333333332,-4.36835891381346,-1.4833333333333332,0.2332,Low,17.5,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+QA,2,1.0,-3.49907918968692,-1.0,0.2318,Low,17.4,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+AE,2,1.3,-4.3259010868217,-1.3,0.2313,Low,17.3,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+JA,5,1.12,-2.089263613861392,-1.12,0.2228,Low,16.7,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+ZI,21,2.461904761904762,-2.4215852660913297,-2.461904761904762,0.2182,Low,16.4,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+ID,1,3.0,-6.60264105642257,-3.0,0.2091,Low,15.7,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+CM,1,0.4,1.64533820840951,-0.4,0.2052,Low,15.4,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+VM,3,0.5,1.9719115854646263,-0.5,0.2033,Low,15.2,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+CY,2,2.35,-3.59116022099447,-2.35,0.2024,Low,15.2,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+BR,4,1.6749999999999998,-0.83857442348008,-1.6749999999999998,0.1997,Low,15.0,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+EG,2,1.9,-1.73267326732674,-1.9,0.1985,Low,14.9,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+AO,11,2.345454545454545,-1.3281017388592244,-2.345454545454545,0.1984,Low,14.9,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+KS,5,0.8,2.233176931757436,-0.8,0.1975,Low,14.8,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+VE,3,3.1666666666666665,-5.1437723680186265,-3.1666666666666665,0.1973,Low,14.8,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+TU,22,2.409090909090909,0.7499254957500895,-2.409090909090909,0.1971,Low,14.8,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+EI,13,2.4538461538461536,-0.4395669592791809,-2.4538461538461536,0.1922,Low,14.4,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+IZ,4,2.675,-2.7140445821475803,-2.675,0.1915,Low,14.4,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+AG,5,1.96,0.163374250223652,-1.96,0.1873,Low,14.0,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+GR,3,1.1333333333333333,2.626594640244463,-1.1333333333333333,0.1844,Low,13.8,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+TS,1,3.0,-3.28571428571428,-3.0,0.1843,Low,13.8,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+CH,4,2.375,-0.4326571159677926,-2.375,0.1811,Low,13.6,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+AR,1,3.4,-3.48837209302325,-3.4,0.1769,Low,13.3,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+LE,5,3.8,-3.481345156432988,-3.8,0.1737,Low,13.0,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+SA,2,4.0,-4.36835891381346,-4.0,0.1716,Low,12.9,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+HU,3,2.7,0.25,-2.7,0.1673,Low,12.5,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+PL,4,2.35,1.628664495114,-2.35,0.1662,Low,12.5,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+AU,6,4.0,0.0,-4.0,0.1446,Low,10.8,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+NZ,1,3.0,2.09895052473763,-3.0,0.144,Low,10.8,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+BC,1,3.4,1.48367952522256,-3.4,0.1397,Low,10.5,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+NC,4,4.1,0.6631299734748,-4.1,0.1345,Low,10.1,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+UP,14,4.435714285714286,2.074341924869757,-4.435714285714286,0.1307,Low,9.8,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+PP,3,3.4,4.94296577946768,-3.4,0.1166,Low,8.7,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+TX,3,5.0,2.86885245901639,-5.0,0.0966,Low,7.2,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+EK,1,7.0,-3.40760157273918,-7.0,0.0963,Low,7.2,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+NO,1,6.0,0.0,-6.0,0.093,Low,7.0,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+FO,2,8.0,-4.25531914893617,-8.0,0.0819,Low,6.1,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+WA,3,6.333333333333333,3.125,-6.333333333333333,0.0651,Low,4.9,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+HK,4,5.725,6.48854961832061,-5.725,0.0548,Low,4.1,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
+NL,1,7.4,5.81818181818182,-7.4,0.0184,Low,1.4,✅ Safe — No restrictions,📈 Stable — Safe to invest,✅ Normal operations,No action needed
